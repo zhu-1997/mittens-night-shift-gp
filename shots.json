@@ -1,0 +1,6 @@
+[
+  { "name": "1-start-grid.jpg", "query": "?shot=start&seed=1" },
+  { "name": "2-item-pickup.jpg", "query": "?shot=pickup&seed=1" },
+  { "name": "3-curve-race.jpg", "query": "?shot=curve&seed=1" },
+  { "name": "4-finish.jpg", "query": "?shot=end&seed=1" }
+]
